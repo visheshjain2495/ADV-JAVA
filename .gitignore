@@ -1,1 +1,55 @@
+# =========================
+# macOS
+# =========================
 .DS_Store
+.AppleDouble
+.LSOverride
+
+# =========================
+# Java
+# =========================
+*.class
+*.log
+
+# Maven / Gradle
+target/
+build/
+out/
+
+# =========================
+# IDEs
+# =========================
+
+# VS Code
+.vscode/
+.history/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# =========================
+# OS / Temp files
+# =========================
+*.tmp
+*.swp
+*.bak
+*~
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.local
+.env.*.local
+
+# =========================
+# Database (optional)
+# =========================
+*.db
+*.sqlite
